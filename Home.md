@@ -2,6 +2,6 @@
 ### Here you'll find all the rules in one neat website.
 
 ## Categories:
-- **General**
+- [**General**](https://github.com/slvoog/discord/wiki/General)
 - **Text Chat**
 - **Bot Specific**
