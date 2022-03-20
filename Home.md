@@ -3,5 +3,5 @@
 
 ## Categories:
 - [**General**](https://github.com/slvoog/discord/wiki/General)
-- **Text Chat**
+- [**Text Chat**](https://github.com/slvoog/discord/wiki/Text-Chat)
 - **Bot Specific**
